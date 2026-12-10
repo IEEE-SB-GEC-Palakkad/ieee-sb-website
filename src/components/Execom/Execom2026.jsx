@@ -53,7 +53,7 @@ const EXECOM_2026 = {
   "SIGHT AFFINITY GROUP": [
     { name: "Adnan Rasheed V", position: "CHAIRPERSON", image: "/images/Execom25/adnan.png", linkedinUrl: "https://www.linkedin.com/in/adnan-rasheed-v-98a549418/" },
     { name: "Pavithra Rajesh", position: "VICE CHAIRPERSON", image: "/images/Execom26/pavithra sight vc.jpg", linkedinUrl: "https://www.linkedin.com/in/pavithra-rajesh-1b83333a4/" },
-    { name: "Ayfa Mehrin P", position: "SECRETARY", image: "/images/Execom26/Ayfa Mehrin Secretary of SIGHT.jpeg", linkedinUrl: "https://www.linkedin.com/in/ayfa-mehrin-palapatta-57056b423/" }
+    { name: "Ayfa Mehrin P", position: "SECRETARY", image: "/images/Execom26/Ayfa Mehrin Secretary of SIGHT. jpg", linkedinUrl: "https://www.linkedin.com/in/ayfa-mehrin-palapatta-57056b423/" }
   ]
 };
 
