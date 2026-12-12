@@ -9,41 +9,42 @@ import "./App.css";
 if (import.meta.env.BASE_URL !== "/") {
   const base = import.meta.env.BASE_URL;
 
-  // 1. Patch property setter
-  const originalSrcDescriptor = Object.getOwnPropertyDescriptor(
-    HTMLImageElement.prototype,
-    "src"
-  );
-
-  if (originalSrcDescriptor && originalSrcDescriptor.set) {
-    Object.defineProperty(HTMLImageElement.prototype, "src", {
-      ...originalSrcDescriptor,
-      set: function (value) {
-        if (typeof value === "string") {
-          if (value.startsWith("/images/")) {
-            value = base + value.substring(1);
-          } else {
-            const originWithImages = window.location.origin + "/images/";
-            if (value.startsWith(originWithImages)) {
-              value =
-                window.location.origin +
-                base +
-                "images/" +
-                value.substring(originWithImages.length);
+  // 1. Patch property setter for images and media elements
+  const patchSrcPrototype = (Proto) => {
+    const originalSrcDescriptor = Object.getOwnPropertyDescriptor(Proto, "src");
+    if (originalSrcDescriptor && originalSrcDescriptor.set) {
+      Object.defineProperty(Proto, "src", {
+        ...originalSrcDescriptor,
+        set: function (value) {
+          if (typeof value === "string") {
+            if (value.startsWith("/images/")) {
+              value = base + value.substring(1);
+            } else {
+              const originWithImages = window.location.origin + "/images/";
+              if (value.startsWith(originWithImages)) {
+                value =
+                  window.location.origin +
+                  base +
+                  "images/" +
+                  value.substring(originWithImages.length);
+              }
             }
           }
+          originalSrcDescriptor.set.call(this, value);
         }
-        originalSrcDescriptor.set.call(this, value);
-      }
-    });
-  }
+      });
+    }
+  };
+
+  patchSrcPrototype(HTMLImageElement.prototype);
+  patchSrcPrototype(HTMLMediaElement.prototype);
 
   // 2. Patch setAttribute
   const originalSetAttribute = Element.prototype.setAttribute;
   Element.prototype.setAttribute = function (name, value) {
     if (
       name === "src" &&
-      this instanceof HTMLImageElement &&
+      (this instanceof HTMLImageElement || this instanceof HTMLMediaElement) &&
       typeof value === "string"
     ) {
       if (value.startsWith("/images/")) {

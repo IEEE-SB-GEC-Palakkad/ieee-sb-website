@@ -146,7 +146,8 @@
 }
 
 .gallery-container.expanded {
-  max-height: 2500px; /* Safe upper bound for gallery grid */
+  max-height: none;
+  overflow: visible;
 }
 
 /* Row blur effects when collapsed */
