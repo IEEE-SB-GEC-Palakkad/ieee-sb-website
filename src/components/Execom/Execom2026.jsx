@@ -33,7 +33,9 @@ const EXECOM_2026 = {
   "IAS CHAPTER": [
     { name: "Gayathri J Pisharady", position: "CHAIRPERSON", image: "/images/Execom26/Gayathri J Pisharady Chair IAS.jpg", linkedinUrl: "https://www.linkedin.com/in/gayathrijpisharady/" },
     { name: "Ayush K Satheesh", position: "VICE CHAIRPERSON", image: "/images/Execom25/ayush.png", linkedinUrl: "https://www.linkedin.com/in/ayush-k-satheesh-93a4a3347/" },
-    { name: "N Fadeela", position: "SECRETARY", image: "/images/Execom26/N Fadeela.jpg", linkedinUrl: "https://www.linkedin.com/in/nfadeela/" }
+    { name: "N Fadeela", position: "SECRETARY", image: "/images/Execom26/N Fadeela.jpg", linkedinUrl: "https://www.linkedin.com/in/nfadeela/" },
+     { name: "Gauiri Shankar G Nair", position: "PROGRAM COORDINATOR", image: "", linkedinUrl: "https://www.linkedin.com/in/gauirishankargnair/" }
+  
   ],
   "CS CHAPTER": [
     { name: "Anu Raj", position: "CHAIRPERSON", image: "/images/Execom26/Anu Raj CS Chair.jpg", linkedinUrl: "https://www.linkedin.com/in/anu-raj-08b2aa367/" },
@@ -43,19 +45,132 @@ const EXECOM_2026 = {
   "COMSOC CHAPTER": [
     { name: "Parthiv Krishna", position: "CHAIRPERSON", image: "/images/Execom25/parthiv.png", linkedinUrl: "https://www.linkedin.com/in/parthivkrishna/" },
     { name: "Shahabas Ahammed", position: "VICE CHAIRPERSON", image: "/images/Execom26/Shahabas Ahammed COMSOC VC.jpg", linkedinUrl: "https://www.linkedin.com/in/shahabas-ahammed-065146334/" },
-    { name: "Sikha V S", position: "SECRETARY", image: "/images/Execom26/SIKHA V S -COMSOC- SECRETARY.jpg", linkedinUrl: "https://www.linkedin.com/in/sikha-v-s-55555b3a3/" }
+    { name: "Sikha V S", position: "SECRETARY", image: "/images/Execom26/SIKHA V S -COMSOC- SECRETARY.jpg", linkedinUrl: "https://www.linkedin.com/in/sikha-v-s-55555b3a3/" },
+    { name: "Sanan farhan", position: "PROGRAM COORDINATOR", image: "", linkedinUrl: "https://www.linkedin.com/in/sanan-farhan-10a63037b/" }
   ],
+  
   "WIE AFFINITY GROUP": [
     { name: "Fidha Fathima Kiliyamannil", position: "CHAIRPERSON", image: "/images/Execom26/Fidha Fathima Kiliyamannil WIE Chair.jpeg", linkedinUrl: "https://www.linkedin.com/in/fathima-nihala-mp-1154162a2/" },
     { name: "Fathima Nihala M P", position: "VICE CHAIRPERSON", image: "/images/Execom26/Nihala wie vc.jpg", linkedinUrl: "https://www.linkedin.com/in/megha-k-348a24333/" },
-    { name: "Megha K", position: "SECRETARY", image: "/images/Execom26/Megha K WIE Secretary.jpg", linkedinUrl: "https://www.linkedin.com/in/famida-cp-b24b4a3b6/" }
+    { name: "Megha K", position: "SECRETARY", image: "/images/Execom26/Megha K WIE Secretary.jpg", linkedinUrl: "https://www.linkedin.com/in/famida-cp-b24b4a3b6/" },
+     { name: "Famida C P", position: "PROGRAM COORDINATOR", image: "", linkedinUrl: "https://www.linkedin.com/in/famida-cp-b24b4a3b6/" }
+  
   ],
   "SIGHT AFFINITY GROUP": [
     { name: "Adnan Rasheed V", position: "CHAIRPERSON", image: "/images/Execom25/adnan.png", linkedinUrl: "https://www.linkedin.com/in/adnan-rasheed-v-98a549418/" },
     { name: "Pavithra Rajesh", position: "VICE CHAIRPERSON", image: "/images/Execom26/pavithra sight vc.jpg", linkedinUrl: "https://www.linkedin.com/in/pavithra-rajesh-1b83333a4/" },
-    { name: "Ayfa Mehrin P", position: "SECRETARY", image: "/images/Execom26/Ayfa Mehrin Secretary of SIGHT.jpeg", linkedinUrl: "https://www.linkedin.com/in/ayfa-mehrin-palapatta-57056b423/" }
+    { name: "Ayfa Mehrin P", position: "SECRETARY", image: "/images/Execom26/Ayfa Mehrin Secretary of SIGHT.jpeg", linkedinUrl: "https://www.linkedin.com/in/ayfa-mehrin-palapatta-57056b423/" },
+    { name: "Sayyid Muhammed Sahad K K", position: "PROGRAM COORDINATOR", image: "", linkedinUrl: "https://www.linkedin.com/in/syd-sahad7/" }
+  
+  
+  ],
+  TEAMS: [
+
+    {
+      name: "Anupama J A  (Web Team)",
+      position: "Developer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/anupamaja"
+    },
+    {
+      name: "Ramsunder Harikumar (Web Team)",
+      position: "Developer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/ramsunder-harikumar-5aab0a353?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    },
+     {
+      name: "Muhammed Shadil MP (Web Team)",
+      position: "Developer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/mhmmdshadil/"
+    },
+     {
+      name: "Aishwarya A Nair (Web Team)",
+      position: "Developer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/aishwarya-a-nair/"
+    },
+    {
+      name: "Akshay Kumar ",
+      position: "Designer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/akshay-kumar-4b1486382?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    },
+    {
+      name: "Bharath Krishna V (Design)",
+      position: "Designer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/bharath-krishna-4b81bb379"
+    },
+    {
+      name: "Prarthana A Nair (Design)",
+      position: "Designer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/prarthana-a-nair-3b0265369?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    },
+     {
+      name: "Gopika k s (Design)",
+      position: "Designer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/gopika-ks-a03920388"
+    },
+    {
+      name: "Anaswara S Nair (Content)",
+      position: "Writer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/anaswara-s-nair-a19229382?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    },
+    {
+      name: "Aparna B (Content)",
+      position: "Writer",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/aparna-b-b57a16356/"
+    },
+     {
+      name: "Muhammed Shihab K (Content)",
+      position: "Writer",
+      image: "",
+      linkedinUrl: "https://in.linkedin.com/in/muhammed-shihab-k-46254337b"
+    },
+   {
+      name: "Hameetha Nassar (MD)",
+      position: "",
+      image: "",
+      linkedinUrl: "http://www.linkedin.com/in/hameethanassar"
+    },
+      {
+      name: "Abhinav krishna p (MD)",
+      position: "",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/abhinav-krishna-p-090835328?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+    },
+      {
+      name: "Fathima Farha C (MD)",
+      position: "",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/fathima-farha-55a95b3b6"
+    },
+    {
+      name: "Haneena Hussain Y  (MD)",
+      position: "",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/haneena-hussain-6123ab32a"
+    },
+    {
+      name: "Muhammed Hisham VK (Media)",
+      position: "Editor",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/muhammed-hisham-531a1532a"
+    },
+    {
+      name: "Libna Pulikottil Wilson  (Media)",
+      position: "Editor",
+      image: "",
+      linkedinUrl: "https://www.linkedin.com/in/libna-pulikottil-wilson-220339386"
+    }
   ]
 };
+
 
 const Execom2026 = () => {
   return (
